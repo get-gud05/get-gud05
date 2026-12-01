@@ -134,14 +134,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#DA5B0B" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Jupyter Notebook 46.99%
+        Jupyter Notebook 47.02%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 35.30%
+        JavaScript 35.27%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
@@ -173,8 +173,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="46.99"
-          d="M 127.3199131209134 172.32292822901195 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
+          size="47.02"
+          d="M 127.21498467577456 172.34291023867718 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
           stroke="#DA5B0B"
           fill="none"
           stroke-width="12">
@@ -184,8 +184,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="35.3"
-          d="M 65.84125366456412 91.60896317498938 A 56.66666666666667 56.66666666666667 0 0 0 127.3199131209134 172.32292822901195"
+          size="35.27"
+          d="M 65.84125366456412 91.60896317498938 A 56.66666666666667 56.66666666666667 0 0 0 127.21498467577456 172.34291023867718"
           stroke="#f1e05a"
           fill="none"
           stroke-width="12">
